@@ -1,6 +1,6 @@
 {
-  "versionCode": 174,
-  "versionName": "2.0.91",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.91/cathuk-2.0.91.apk",
-  "notes": "Pemberitahuan update otomatis saat aplikasi dibuka."
+  "versionCode": 175,
+  "versionName": "2.0.92",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.92/cathuk-2.0.92.apk",
+  "notes": "Header lebih rapi: versi kecil di bawah judul, semua teks tab & ringkasan rata tengah, dan tiap item diberi kotak transparan mengikuti tema."
 }
