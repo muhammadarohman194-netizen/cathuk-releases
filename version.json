@@ -1,6 +1,6 @@
 {
-  "versionCode": 180,
-  "versionName": "2.0.97",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.97/cathuk-2.0.97.apk",
-  "notes": "Rilis resmi bertanda tangan keystore tetap (non-debug)."
+  "versionCode": 181,
+  "versionName": "2.0.98",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.98/cathuk-2.0.98.apk",
+  "notes": "Pop-up panduan izin sekali saat pertama install (mikrofon, notifikasi, alarm, dan update otomatis)."
 }
