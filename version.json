@@ -1,6 +1,6 @@
 {
-  "versionCode": 183,
-  "versionName": "2.0.100",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.100/cathuk-2.0.100.apk",
-  "notes": "Kunci Mode Developer dengan PIN, sembunyikan Server Termux dari user biasa, dan tambah label PRO pada fitur tema kustom."
+  "versionCode": 184,
+  "versionName": "2.0.101",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.101/cathuk-2.0.101.apk",
+  "notes": "Aktivasi kode lisensi PRO HUTG-... tersambung langsung ke server CS ASNYchat (1 kode = 1 HP) dan contoh kode dirapikan."
 }
