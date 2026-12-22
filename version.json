@@ -1,6 +1,6 @@
 {
-  "versionCode": 181,
-  "versionName": "2.0.98",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.98/cathuk-2.0.98.apk",
-  "notes": "Pop-up panduan izin sekali saat pertama install (mikrofon, notifikasi, alarm, dan update otomatis)."
+  "versionCode": 183,
+  "versionName": "2.0.100",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.100/cathuk-2.0.100.apk",
+  "notes": "Kunci Mode Developer dengan PIN, sembunyikan Server Termux dari user biasa, dan tambah label PRO pada fitur tema kustom."
 }
