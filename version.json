@@ -1,6 +1,6 @@
 {
-  "versionCode": 175,
-  "versionName": "2.0.92",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.92/cathuk-2.0.92.apk",
-  "notes": "Header lebih rapi: versi kecil di bawah judul, semua teks tab & ringkasan rata tengah, dan tiap item diberi kotak transparan mengikuti tema."
+  "versionCode": 176,
+  "versionName": "2.0.93",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.93/cathuk-2.0.93.apk",
+  "notes": "Sub-tab Catatan Keuangan serasi dengan kotak transparan rata tengah, plus unduh update langsung di dalam aplikasi dengan progress bar."
 }
