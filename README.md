@@ -4,10 +4,10 @@ Aplikasi Android untuk mencatat hutang, piutang, dan keuangan harian secara loka
 
 ## Versi Terbaru
 
-- **Versi:** `v2.0.104` (build `187`)
-- **Tanggal Rilis:** 23 Dec 2026, 09:17 WIB
-- **Unduhan Langsung:** [Download v2.0.104 APK](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.104/cathuk-2.0.104.apk)
-- **Catatan Perubahan:** Onboarding 4 slide bisa digeser kiri/kanan, tombol bawah tidak terpotong, dan kunci sidik jari default nonaktif saat pertama install.
+- **Versi:** `v2.0.105` (build `188`)
+- **Tanggal Rilis:** 23 Dec 2026, 09:35 WIB
+- **Unduhan Langsung:** [Download v2.0.105 APK](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.105/cathuk-2.0.105.apk)
+- **Catatan Perubahan:** Mic khusus beranda, tombol + tengah nav, status biometrik jelas, kritik & saran ke CS admin
 
 > **Cara update:** Pasang langsung menimpa aplikasi lama (**jangan di-uninstall**) supaya semua data tetap aman.
 
@@ -15,6 +15,7 @@ Aplikasi Android untuk mencatat hutang, piutang, dan keuangan harian secara loka
 
 | Versi | Tanggal Rilis | Deskripsi | APK |
 | --- | --- | --- | --- |
+| **v2.0.105** (`188`) | 23 Dec 2026, 09:35 WIB | Mic khusus beranda, tombol + tengah nav, status biometrik jelas, kritik & saran ke CS admin | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.105/cathuk-2.0.105.apk) |
 | **v2.0.104** (`187`) | 23 Dec 2026, 09:17 WIB | Onboarding 4 slide bisa digeser kiri/kanan, tombol bawah tidak terpotong, dan kunci sidik jari default nonaktif saat pertama install. | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.104/cathuk-2.0.104.apk) |
 | **v2.0.103** (`186`) | 23 Dec 2026, 09:02 WIB | Tampilan baru selaras promo: tombol notifikasi di header, kartu catatan kotak-kotak, halaman Analisis grafik 6 bulan, dan navigasi bawah. | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.103/cathuk-2.0.103.apk) |
 | **v2.0.102** (`185`) | 23 Dec 2026, 08:49 WIB | Tambah 4 poster pengenalan fitur cathuk PRO saat pertama install. | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.102/cathuk-2.0.102.apk) |

@@ -1,6 +1,6 @@
 {
-  "versionCode": 187,
-  "versionName": "2.0.104",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.104/cathuk-2.0.104.apk",
-  "notes": "Onboarding 4 slide bisa digeser kiri/kanan, tombol bawah tidak terpotong, dan kunci sidik jari default nonaktif saat pertama install."
+  "versionCode": 188,
+  "versionName": "2.0.105",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.105/cathuk-2.0.105.apk",
+  "notes": "Mic khusus beranda, tombol + tengah nav, status biometrik jelas, kritik & saran ke CS admin"
 }
