@@ -4,10 +4,10 @@ Aplikasi Android untuk mencatat hutang, piutang, dan keuangan harian secara loka
 
 ## Versi Terbaru
 
-- **Versi:** `v2.0.118` (build `201`)
-- **Tanggal Rilis:** 23 Dec 2026, 20:03 WIB
-- **Unduhan Langsung:** [Download v2.0.118 APK](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.118/cathuk-2.0.118.apk)
-- **Catatan Perubahan:** Upgrade Kritik & Saran: panduan dinamis, form masalah/perbaikan, dan screenshot galeri
+- **Versi:** `v2.0.120` (build `203`)
+- **Tanggal Rilis:** 23 Dec 2026, 20:36 WIB
+- **Unduhan Langsung:** [Download v2.0.120 APK](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.120/cathuk-2.0.120.apk)
+- **Catatan Perubahan:** Tema foto CenterCrop frosted & Analisis sesuai tema
 
 > **Cara update:** Pasang langsung menimpa aplikasi lama (**jangan di-uninstall**) supaya semua data tetap aman.
 
@@ -15,6 +15,7 @@ Aplikasi Android untuk mencatat hutang, piutang, dan keuangan harian secara loka
 
 | Versi | Tanggal Rilis | Deskripsi | APK |
 | --- | --- | --- | --- |
+| **v2.0.120** (`203`) | 23 Dec 2026, 20:36 WIB | Tema foto CenterCrop frosted & Analisis sesuai tema | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.120/cathuk-2.0.120.apk) |
 | **v2.0.118** (`201`) | 23 Dec 2026, 20:03 WIB | Upgrade Kritik & Saran: panduan dinamis, form masalah/perbaikan, dan screenshot galeri | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.118/cathuk-2.0.118.apk) |
 | **v2.0.115** (`198`) | 23 Dec 2026, 19:04 WIB | Kunci mic Asisten untuk akun biasa & ganti ikon mic vektor minimalis | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.115/cathuk-2.0.115.apk) |
 | **v2.0.114** (`197`) | 23 Dec 2026, 18:50 WIB | Kunci Mode Curhat & Pendengar Setia jadi 🔒 Curhat PRO khusus akun PRO | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.114/cathuk-2.0.114.apk) |
