@@ -1,6 +1,6 @@
 {
-  "versionCode": 194,
-  "versionName": "2.0.111",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.111/cathuk-2.0.111.apk",
-  "notes": "Kunci tombol asisten suara dengan ikon \ud83d\udd12 Suara PRO untuk akun biasa"
+  "versionCode": 195,
+  "versionName": "2.0.112",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.112/cathuk-2.0.112.apk",
+  "notes": "Sinkronisasi otomatis status lisensi PRO dengan server (auto-cabut saat revoke)"
 }

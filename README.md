@@ -4,10 +4,10 @@ Aplikasi Android untuk mencatat hutang, piutang, dan keuangan harian secara loka
 
 ## Versi Terbaru
 
-- **Versi:** `v2.0.111` (build `194`)
-- **Tanggal Rilis:** 23 Dec 2026, 15:23 WIB
-- **Unduhan Langsung:** [Download v2.0.111 APK](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.111/cathuk-2.0.111.apk)
-- **Catatan Perubahan:** Kunci tombol asisten suara dengan ikon 🔒 Suara PRO untuk akun biasa
+- **Versi:** `v2.0.112` (build `195`)
+- **Tanggal Rilis:** 23 Dec 2026, 16:14 WIB
+- **Unduhan Langsung:** [Download v2.0.112 APK](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.112/cathuk-2.0.112.apk)
+- **Catatan Perubahan:** Sinkronisasi otomatis status lisensi PRO dengan server (auto-cabut saat revoke)
 
 > **Cara update:** Pasang langsung menimpa aplikasi lama (**jangan di-uninstall**) supaya semua data tetap aman.
 
@@ -15,6 +15,7 @@ Aplikasi Android untuk mencatat hutang, piutang, dan keuangan harian secara loka
 
 | Versi | Tanggal Rilis | Deskripsi | APK |
 | --- | --- | --- | --- |
+| **v2.0.112** (`195`) | 23 Dec 2026, 16:14 WIB | Sinkronisasi otomatis status lisensi PRO dengan server (auto-cabut saat revoke) | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.112/cathuk-2.0.112.apk) |
 | **v2.0.111** (`194`) | 23 Dec 2026, 15:23 WIB | Kunci tombol asisten suara dengan ikon 🔒 Suara PRO untuk akun biasa | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.111/cathuk-2.0.111.apk) |
 | **v2.0.110** (`193`) | 23 Dec 2026, 14:48 WIB | Samakan tab Catatan Keuangan: kartu ber-ikon bulat & grafik Analisis inline | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.110/cathuk-2.0.110.apk) |
 | **v2.0.109** (`192`) | 23 Dec 2026, 13:05 WIB | Beranda ala iklan: kartu catatan ber-ikon & kartu grafik Analisis inline | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.109/cathuk-2.0.109.apk) |
