@@ -1,11 +1,18 @@
 {
-  "versionCode": 207,
-  "versionName": "2.0.124",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.124/cathuk-2.0.124.apk",
-  "notes": "Perbaikan AI asisten: beda CEK vs CATAT & tanggal bulan",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.125...",
+  "versionCode": 209,
+  "versionName": "2.0.126",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.126/cathuk-2.0.126.apk",
+  "notes": "Asisten: tanya bulan otomatis (lintas tahun) & bersihkan nama item",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.126",
+      "title": "Pembaruan v2.0.126",
+      "message": "Asisten: tanya bulan otomatis (lintas tahun) & bersihkan nama item",
+      "date": "23 Dec 2026, 23:17 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.124",
       "title": "Pembaruan v2.0.124",
