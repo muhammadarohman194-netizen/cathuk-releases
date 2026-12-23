@@ -1,11 +1,18 @@
 {
-  "versionCode": 210,
-  "versionName": "2.0.127",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.127/cathuk-2.0.127.apk",
-  "notes": "Grafik analisis balok + garis selisih dengan angka",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.127...",
+  "versionCode": 211,
+  "versionName": "2.0.128",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.128/cathuk-2.0.128.apk",
+  "notes": "Grafik gelombang Analisis & label otomatis tab Keuangan/Hutang",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.128",
+      "title": "Pembaruan v2.0.128",
+      "message": "Grafik gelombang Analisis & label otomatis tab Keuangan/Hutang",
+      "date": "24 Dec 2026, 00:11 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.127",
       "title": "Pembaruan v2.0.127",
