@@ -1,6 +1,6 @@
 {
-  "versionCode": 189,
-  "versionName": "2.0.106",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.106/cathuk-2.0.106.apk",
-  "notes": "Tampilkan status Kunci Biometrik Aktif/Nonaktif dan menu Kritik & Saran ke CS admin"
+  "versionCode": 190,
+  "versionName": "2.0.107",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.107/cathuk-2.0.107.apk",
+  "notes": "Fix mic tertutup drawer menu saat dibuka"
 }

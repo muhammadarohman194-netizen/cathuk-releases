@@ -4,10 +4,10 @@ Aplikasi Android untuk mencatat hutang, piutang, dan keuangan harian secara loka
 
 ## Versi Terbaru
 
-- **Versi:** `v2.0.106` (build `189`)
-- **Tanggal Rilis:** 23 Dec 2026, 09:57 WIB
-- **Unduhan Langsung:** [Download v2.0.106 APK](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.106/cathuk-2.0.106.apk)
-- **Catatan Perubahan:** Tampilkan status Kunci Biometrik Aktif/Nonaktif dan menu Kritik & Saran ke CS admin
+- **Versi:** `v2.0.107` (build `190`)
+- **Tanggal Rilis:** 23 Dec 2026, 10:13 WIB
+- **Unduhan Langsung:** [Download v2.0.107 APK](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.107/cathuk-2.0.107.apk)
+- **Catatan Perubahan:** Fix mic tertutup drawer menu saat dibuka
 
 > **Cara update:** Pasang langsung menimpa aplikasi lama (**jangan di-uninstall**) supaya semua data tetap aman.
 
@@ -15,6 +15,7 @@ Aplikasi Android untuk mencatat hutang, piutang, dan keuangan harian secara loka
 
 | Versi | Tanggal Rilis | Deskripsi | APK |
 | --- | --- | --- | --- |
+| **v2.0.107** (`190`) | 23 Dec 2026, 10:13 WIB | Fix mic tertutup drawer menu saat dibuka | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.107/cathuk-2.0.107.apk) |
 | **v2.0.106** (`189`) | 23 Dec 2026, 09:57 WIB | Tampilkan status Kunci Biometrik Aktif/Nonaktif dan menu Kritik & Saran ke CS admin | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.106/cathuk-2.0.106.apk) |
 | **v2.0.105** (`188`) | 23 Dec 2026, 09:35 WIB | Mic khusus beranda, tombol + tengah nav, status biometrik jelas, kritik & saran ke CS admin | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.105/cathuk-2.0.105.apk) |
 | **v2.0.104** (`187`) | 23 Dec 2026, 09:17 WIB | Onboarding 4 slide bisa digeser kiri/kanan, tombol bawah tidak terpotong, dan kunci sidik jari default nonaktif saat pertama install. | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.104/cathuk-2.0.104.apk) |
