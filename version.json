@@ -3,8 +3,8 @@
   "versionName": "2.0.126",
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.126/cathuk-2.0.126.apk",
   "notes": "Asisten: tanya bulan otomatis (lintas tahun) & bersihkan nama item",
-  "deploying": false,
-  "deployMessage": "",
+  "deploying": true,
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.126...",
   "notifications": [
     {
       "id": "v2.0.126",
