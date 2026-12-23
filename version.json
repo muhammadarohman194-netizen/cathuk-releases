@@ -3,8 +3,8 @@
   "versionName": "2.0.123",
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.123/cathuk-2.0.123.apk",
   "notes": "Lonceng notif angka, kotak pesan murni & status deploying",
-  "deploying": false,
-  "deployMessage": "",
+  "deploying": true,
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.123...",
   "notifications": [
     {
       "id": "v2.0.123",
