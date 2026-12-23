@@ -1,8 +1,17 @@
 {
-  "versionCode": 205,
-  "versionName": "2.0.122",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.122/cathuk-2.0.122.apk",
-  "notes": "Aktifkan kembali slider transparansi kartu di tema foto",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.122..."
+  "versionCode": 206,
+  "versionName": "2.0.123",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.123/cathuk-2.0.123.apk",
+  "notes": "Lonceng notif angka, kotak pesan murni & status deploying",
+  "deploying": false,
+  "deployMessage": "",
+  "notifications": [
+    {
+      "id": "v2.0.123",
+      "title": "Pembaruan v2.0.123",
+      "message": "Lonceng notif angka, kotak pesan murni & status deploying",
+      "date": "23 Dec 2026, 21:46 WIB",
+      "type": "release"
+    }
+  ]
 }
