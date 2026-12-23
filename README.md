@@ -4,10 +4,10 @@ Aplikasi Android untuk mencatat hutang, piutang, dan keuangan harian secara loka
 
 ## Versi Terbaru
 
-- **Versi:** `v2.0.120` (build `203`)
-- **Tanggal Rilis:** 23 Dec 2026, 20:36 WIB
-- **Unduhan Langsung:** [Download v2.0.120 APK](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.120/cathuk-2.0.120.apk)
-- **Catatan Perubahan:** Tema foto CenterCrop frosted & Analisis sesuai tema
+- **Versi:** `v2.0.121` (build `204`)
+- **Tanggal Rilis:** 23 Dec 2026, 20:55 WIB
+- **Unduhan Langsung:** [Download v2.0.121 APK](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.121/cathuk-2.0.121.apk)
+- **Catatan Perubahan:** Tema foto gaya widget, popup solid & harga PRO otomatis
 
 > **Cara update:** Pasang langsung menimpa aplikasi lama (**jangan di-uninstall**) supaya semua data tetap aman.
 
@@ -15,6 +15,7 @@ Aplikasi Android untuk mencatat hutang, piutang, dan keuangan harian secara loka
 
 | Versi | Tanggal Rilis | Deskripsi | APK |
 | --- | --- | --- | --- |
+| **v2.0.121** (`204`) | 23 Dec 2026, 20:55 WIB | Tema foto gaya widget, popup solid & harga PRO otomatis | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.121/cathuk-2.0.121.apk) |
 | **v2.0.120** (`203`) | 23 Dec 2026, 20:36 WIB | Tema foto CenterCrop frosted & Analisis sesuai tema | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.120/cathuk-2.0.120.apk) |
 | **v2.0.118** (`201`) | 23 Dec 2026, 20:03 WIB | Upgrade Kritik & Saran: panduan dinamis, form masalah/perbaikan, dan screenshot galeri | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.118/cathuk-2.0.118.apk) |
 | **v2.0.115** (`198`) | 23 Dec 2026, 19:04 WIB | Kunci mic Asisten untuk akun biasa & ganti ikon mic vektor minimalis | [Unduh](https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.115/cathuk-2.0.115.apk) |
