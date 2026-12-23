@@ -3,8 +3,8 @@
   "versionName": "2.0.124",
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.124/cathuk-2.0.124.apk",
   "notes": "Perbaikan AI asisten: beda CEK vs CATAT & tanggal bulan",
-  "deploying": false,
-  "deployMessage": "",
+  "deploying": true,
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.124...",
   "notifications": [
     {
       "id": "v2.0.124",
