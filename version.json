@@ -1,11 +1,18 @@
 {
-  "versionCode": 215,
-  "versionName": "2.0.132",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.132/cathuk-2.0.132.apk",
-  "notes": "Tema Auto Siang/Malam & perbaikan kontras angka gelap",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.132...",
+  "versionCode": 216,
+  "versionName": "2.0.133",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.133/cathuk-2.0.133.apk",
+  "notes": "Perbaiki tema Auto Siang/Malam agar langsung gelap saat malam",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.133",
+      "title": "Pembaruan v2.0.133",
+      "message": "Perbaiki tema Auto Siang/Malam agar langsung gelap saat malam",
+      "date": "24 Dec 2026, 18:42 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.132",
       "title": "Pembaruan v2.0.132",
