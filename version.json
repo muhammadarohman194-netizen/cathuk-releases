@@ -1,11 +1,18 @@
 {
-  "versionCode": 218,
-  "versionName": "2.0.135",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.135/cathuk-2.0.135.apk",
-  "notes": "Tombol Auto Siang/Malam di setiap tema toko tema",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.136...",
+  "versionCode": 220,
+  "versionName": "2.0.137",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.137/cathuk-2.0.137.apk",
+  "notes": "Dialog notif ikut tema + tombol hapus & hapus semua riwayat",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.137",
+      "title": "Pembaruan v2.0.137",
+      "message": "Dialog notif ikut tema + tombol hapus & hapus semua riwayat",
+      "date": "24 Dec 2026, 19:45 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.135",
       "title": "Pembaruan v2.0.135",
