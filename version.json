@@ -1,11 +1,18 @@
 {
-  "versionCode": 222,
-  "versionName": "2.0.139",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.139/cathuk-2.0.139.apk",
-  "notes": "Sembunyikan tombol melayang Mendengarkan & suara Asisten siap mendengarkan saat aktif",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.139...",
+  "versionCode": 223,
+  "versionName": "2.0.140",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.140/cathuk-2.0.140.apk",
+  "notes": "Perbaiki kontras warna teks di semua tema",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.140",
+      "title": "Pembaruan v2.0.140",
+      "message": "Perbaiki kontras warna teks di semua tema",
+      "date": "25 Dec 2026, 03:21 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.139",
       "title": "Pembaruan v2.0.139",
