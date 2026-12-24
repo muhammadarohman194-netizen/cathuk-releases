@@ -1,11 +1,18 @@
 {
-  "versionCode": 211,
-  "versionName": "2.0.128",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.128/cathuk-2.0.128.apk",
-  "notes": "Grafik gelombang Analisis & label otomatis tab Keuangan/Hutang",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.129...",
+  "versionCode": 213,
+  "versionName": "2.0.130",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.130/cathuk-2.0.130.apk",
+  "notes": "Aktifkan R8 obfuscation & perkecil ukuran APK",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.130",
+      "title": "Pembaruan v2.0.130",
+      "message": "Aktifkan R8 obfuscation & perkecil ukuran APK",
+      "date": "24 Dec 2026, 15:39 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.128",
       "title": "Pembaruan v2.0.128",
