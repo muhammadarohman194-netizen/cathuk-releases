@@ -1,11 +1,18 @@
 {
-  "versionCode": 220,
-  "versionName": "2.0.137",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.137/cathuk-2.0.137.apk",
-  "notes": "Dialog notif ikut tema + tombol hapus & hapus semua riwayat",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.137...",
+  "versionCode": 221,
+  "versionName": "2.0.138",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.138/cathuk-2.0.138.apk",
+  "notes": "Asisten: tampilkan semua item satu persatu, filter pengeluaran/pemasukan & jeda mic anti-echo",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.138",
+      "title": "Pembaruan v2.0.138",
+      "message": "Asisten: tampilkan semua item satu persatu, filter pengeluaran/pemasukan & jeda mic anti-echo",
+      "date": "24 Dec 2026, 23:19 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.137",
       "title": "Pembaruan v2.0.137",
