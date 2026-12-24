@@ -3,8 +3,8 @@
   "versionName": "2.0.130",
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.130/cathuk-2.0.130.apk",
   "notes": "Aktifkan R8 obfuscation & perkecil ukuran APK",
-  "deploying": false,
-  "deployMessage": "",
+  "deploying": true,
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.130...",
   "notifications": [
     {
       "id": "v2.0.130",
