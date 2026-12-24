@@ -3,8 +3,8 @@
   "versionName": "2.0.138",
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.138/cathuk-2.0.138.apk",
   "notes": "Asisten: tampilkan semua item satu persatu, filter pengeluaran/pemasukan & jeda mic anti-echo",
-  "deploying": false,
-  "deployMessage": "",
+  "deploying": true,
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.138...",
   "notifications": [
     {
       "id": "v2.0.138",
