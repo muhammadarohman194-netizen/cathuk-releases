@@ -4,7 +4,7 @@
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.133/cathuk-2.0.133.apk",
   "notes": "Perbaiki tema Auto Siang/Malam agar langsung gelap saat malam",
   "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.133...",
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.134...",
   "notifications": [
     {
       "id": "v2.0.133",
