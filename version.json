@@ -1,11 +1,18 @@
 {
-  "versionCode": 213,
-  "versionName": "2.0.130",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.130/cathuk-2.0.130.apk",
-  "notes": "Aktifkan R8 obfuscation & perkecil ukuran APK",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.131...",
+  "versionCode": 215,
+  "versionName": "2.0.132",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.132/cathuk-2.0.132.apk",
+  "notes": "Tema Auto Siang/Malam & perbaikan kontras angka gelap",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.132",
+      "title": "Pembaruan v2.0.132",
+      "message": "Tema Auto Siang/Malam & perbaikan kontras angka gelap",
+      "date": "24 Dec 2026, 16:23 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.130",
       "title": "Pembaruan v2.0.130",
