@@ -3,8 +3,8 @@
   "versionName": "2.0.143",
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.143/cathuk-2.0.143.apk",
   "notes": "Asisten pintar: arahkan bayar cicilan + pilih foto bukti sebelum bayar",
-  "deploying": false,
-  "deployMessage": "",
+  "deploying": true,
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.143...",
   "notifications": [
     {
       "id": "v2.0.143",
