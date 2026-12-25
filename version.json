@@ -3,8 +3,8 @@
   "versionName": "2.0.151",
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.151/cathuk-2.0.151.apk",
   "notes": "Tambah deteksi notifikasi transaksi bank, e-wallet & paylater (offline)",
-  "deploying": false,
-  "deployMessage": "",
+  "deploying": true,
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.151...",
   "notifications": [
     {
       "id": "v2.0.151",
