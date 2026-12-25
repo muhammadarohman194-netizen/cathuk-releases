@@ -1,11 +1,18 @@
 {
-  "versionCode": 224,
-  "versionName": "2.0.141",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.141/cathuk-2.0.141.apk",
-  "notes": "Ubah status Asisten Aktif menjadi loading Mendengarkan...",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.141...",
+  "versionCode": 225,
+  "versionName": "2.0.142",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.142/cathuk-2.0.142.apk",
+  "notes": "Ganti spinner Asisten dengan animasi gelombang suara",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.142",
+      "title": "Pembaruan v2.0.142",
+      "message": "Ganti spinner Asisten dengan animasi gelombang suara",
+      "date": "25 Dec 2026, 15:17 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.141",
       "title": "Pembaruan v2.0.141",
