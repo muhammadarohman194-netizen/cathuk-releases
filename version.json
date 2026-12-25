@@ -1,11 +1,18 @@
 {
-  "versionCode": 231,
-  "versionName": "2.0.148",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.148/cathuk-2.0.148.apk",
-  "notes": "Tutup otomatis Ruang Obrolan saat diarahkan ke bayar/cek cicilan",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.148...",
+  "versionCode": 232,
+  "versionName": "2.0.149",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.149/cathuk-2.0.149.apk",
+  "notes": "Sebutkan nominal cicilan otomatis & cegah salah minta nominal",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.149",
+      "title": "Pembaruan v2.0.149",
+      "message": "Sebutkan nominal cicilan otomatis & cegah salah minta nominal",
+      "date": "25 Dec 2026, 20:28 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.148",
       "title": "Pembaruan v2.0.148",
@@ -102,13 +109,6 @@
       "title": "Pembaruan v2.0.132",
       "message": "Tema Auto Siang/Malam & perbaikan kontras angka gelap",
       "date": "24 Dec 2026, 16:23 WIB",
-      "type": "release"
-    },
-    {
-      "id": "v2.0.130",
-      "title": "Pembaruan v2.0.130",
-      "message": "Aktifkan R8 obfuscation & perkecil ukuran APK",
-      "date": "24 Dec 2026, 15:39 WIB",
       "type": "release"
     }
   ]
