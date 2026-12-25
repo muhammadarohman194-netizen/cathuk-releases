@@ -4,7 +4,7 @@
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.149/cathuk-2.0.149.apk",
   "notes": "Sebutkan nominal cicilan otomatis & cegah salah minta nominal",
   "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.149...",
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.150...",
   "notifications": [
     {
       "id": "v2.0.149",
