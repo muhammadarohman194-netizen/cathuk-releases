@@ -1,11 +1,18 @@
 {
-  "versionCode": 226,
-  "versionName": "2.0.143",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.143/cathuk-2.0.143.apk",
-  "notes": "Asisten pintar: arahkan bayar cicilan + pilih foto bukti sebelum bayar",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.143...",
+  "versionCode": 227,
+  "versionName": "2.0.144",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.144/cathuk-2.0.144.apk",
+  "notes": "Sambungkan Ruang Obrolan ke asisten bayar cicilan & pilih foto bukti",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.144",
+      "title": "Pembaruan v2.0.144",
+      "message": "Sambungkan Ruang Obrolan ke asisten bayar cicilan & pilih foto bukti",
+      "date": "25 Dec 2026, 19:04 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.143",
       "title": "Pembaruan v2.0.143",
@@ -102,13 +109,6 @@
       "title": "Pembaruan v2.0.126",
       "message": "Asisten: tanya bulan otomatis (lintas tahun) & bersihkan nama item",
       "date": "23 Dec 2026, 23:17 WIB",
-      "type": "release"
-    },
-    {
-      "id": "v2.0.124",
-      "title": "Pembaruan v2.0.124",
-      "message": "Perbaikan AI asisten: beda CEK vs CATAT & tanggal bulan",
-      "date": "23 Dec 2026, 22:19 WIB",
       "type": "release"
     }
   ]
