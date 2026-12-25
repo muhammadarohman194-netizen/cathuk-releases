@@ -3,8 +3,8 @@
   "versionName": "2.0.144",
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.144/cathuk-2.0.144.apk",
   "notes": "Sambungkan Ruang Obrolan ke asisten bayar cicilan & pilih foto bukti",
-  "deploying": false,
-  "deployMessage": "",
+  "deploying": true,
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.144...",
   "notifications": [
     {
       "id": "v2.0.144",
