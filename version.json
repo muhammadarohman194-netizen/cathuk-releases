@@ -1,11 +1,18 @@
 {
-  "versionCode": 225,
-  "versionName": "2.0.142",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.142/cathuk-2.0.142.apk",
-  "notes": "Ganti spinner Asisten dengan animasi gelombang suara",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.142...",
+  "versionCode": 226,
+  "versionName": "2.0.143",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.143/cathuk-2.0.143.apk",
+  "notes": "Asisten pintar: arahkan bayar cicilan + pilih foto bukti sebelum bayar",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.143",
+      "title": "Pembaruan v2.0.143",
+      "message": "Asisten pintar: arahkan bayar cicilan + pilih foto bukti sebelum bayar",
+      "date": "25 Dec 2026, 18:51 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.142",
       "title": "Pembaruan v2.0.142",
@@ -102,13 +109,6 @@
       "title": "Pembaruan v2.0.124",
       "message": "Perbaikan AI asisten: beda CEK vs CATAT & tanggal bulan",
       "date": "23 Dec 2026, 22:19 WIB",
-      "type": "release"
-    },
-    {
-      "id": "v2.0.123",
-      "title": "Pembaruan v2.0.123",
-      "message": "Lonceng notif angka, kotak pesan murni & status deploying",
-      "date": "23 Dec 2026, 21:46 WIB",
       "type": "release"
     }
   ]
