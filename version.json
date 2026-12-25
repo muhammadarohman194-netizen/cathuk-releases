@@ -1,11 +1,18 @@
 {
-  "versionCode": 229,
-  "versionName": "2.0.146",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.146/cathuk-2.0.146.apk",
-  "notes": "Tambah watermark logo & tulisan cathuk di latar belakang semua tema",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.147...",
+  "versionCode": 231,
+  "versionName": "2.0.148",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.148/cathuk-2.0.148.apk",
+  "notes": "Tutup otomatis Ruang Obrolan saat diarahkan ke bayar/cek cicilan",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.148",
+      "title": "Pembaruan v2.0.148",
+      "message": "Tutup otomatis Ruang Obrolan saat diarahkan ke bayar/cek cicilan",
+      "date": "25 Dec 2026, 20:16 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.146",
       "title": "Pembaruan v2.0.146",
@@ -102,13 +109,6 @@
       "title": "Pembaruan v2.0.130",
       "message": "Aktifkan R8 obfuscation & perkecil ukuran APK",
       "date": "24 Dec 2026, 15:39 WIB",
-      "type": "release"
-    },
-    {
-      "id": "v2.0.128",
-      "title": "Pembaruan v2.0.128",
-      "message": "Grafik gelombang Analisis & label otomatis tab Keuangan/Hutang",
-      "date": "24 Dec 2026, 00:11 WIB",
       "type": "release"
     }
   ]
