@@ -4,7 +4,7 @@
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.146/cathuk-2.0.146.apk",
   "notes": "Tambah watermark logo & tulisan cathuk di latar belakang semua tema",
   "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.146...",
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.147...",
   "notifications": [
     {
       "id": "v2.0.146",
