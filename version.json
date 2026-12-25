@@ -3,8 +3,8 @@
   "versionName": "2.0.142",
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.142/cathuk-2.0.142.apk",
   "notes": "Ganti spinner Asisten dengan animasi gelombang suara",
-  "deploying": false,
-  "deployMessage": "",
+  "deploying": true,
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.142...",
   "notifications": [
     {
       "id": "v2.0.142",
