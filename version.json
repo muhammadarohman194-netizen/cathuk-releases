@@ -1,11 +1,18 @@
 {
-  "versionCode": 234,
-  "versionName": "2.0.151",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.151/cathuk-2.0.151.apk",
-  "notes": "Tambah deteksi notifikasi transaksi bank, e-wallet & paylater (offline)",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.151...",
+  "versionCode": 235,
+  "versionName": "2.0.152",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.152/cathuk-2.0.152.apk",
+  "notes": "Ikon aplikasi baru & otomatis berubah warna mengikuti tema",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.152",
+      "title": "Pembaruan v2.0.152",
+      "message": "Ikon aplikasi baru & otomatis berubah warna mengikuti tema",
+      "date": "25 Dec 2026, 23:20 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.151",
       "title": "Pembaruan v2.0.151",
@@ -102,13 +109,6 @@
       "title": "Pembaruan v2.0.135",
       "message": "Tombol Auto Siang/Malam di setiap tema toko tema",
       "date": "24 Dec 2026, 19:07 WIB",
-      "type": "release"
-    },
-    {
-      "id": "v2.0.133",
-      "title": "Pembaruan v2.0.133",
-      "message": "Perbaiki tema Auto Siang/Malam agar langsung gelap saat malam",
-      "date": "24 Dec 2026, 18:42 WIB",
       "type": "release"
     }
   ]
