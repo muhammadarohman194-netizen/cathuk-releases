@@ -1,11 +1,18 @@
 {
-  "versionCode": 236,
-  "versionName": "2.0.153",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.153/cathuk-2.0.153.apk",
-  "notes": "Fix deteksi notif BCA Financial Diary (pengeluaran/pemasukan/pembayaran)",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.153...",
+  "versionCode": 237,
+  "versionName": "2.0.154",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.154/cathuk-2.0.154.apk",
+  "notes": "Fix deteksi notif BCA Financial Diary + scan notif aktif",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.154",
+      "title": "Pembaruan v2.0.154",
+      "message": "Fix deteksi notif BCA Financial Diary + scan notif aktif",
+      "date": "26 Dec 2026, 08:21 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.153",
       "title": "Pembaruan v2.0.153",
@@ -102,13 +109,6 @@
       "title": "Pembaruan v2.0.138",
       "message": "Asisten: tampilkan semua item satu persatu, filter pengeluaran/pemasukan & jeda mic anti-echo",
       "date": "24 Dec 2026, 23:19 WIB",
-      "type": "release"
-    },
-    {
-      "id": "v2.0.137",
-      "title": "Pembaruan v2.0.137",
-      "message": "Dialog notif ikut tema + tombol hapus & hapus semua riwayat",
-      "date": "24 Dec 2026, 19:45 WIB",
       "type": "release"
     }
   ]
