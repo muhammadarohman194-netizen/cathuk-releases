@@ -4,7 +4,7 @@
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.156/cathuk-2.0.156.apk",
   "notes": "Fix notif bank dobel dengan dedupe permanen & jam asli transaksi",
   "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.156...",
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.157...",
   "notifications": [
     {
       "id": "v2.0.156",
