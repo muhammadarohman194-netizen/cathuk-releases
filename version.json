@@ -3,8 +3,8 @@
   "versionName": "2.0.159",
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.159/cathuk-2.0.159.apk",
   "notes": "Tampilan notif terpisah ala Shopee (tab Bank & Info App) + status baca polos",
-  "deploying": false,
-  "deployMessage": "",
+  "deploying": true,
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.159...",
   "notifications": [
     {
       "id": "v2.0.159",
