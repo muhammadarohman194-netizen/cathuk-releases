@@ -1,11 +1,18 @@
 {
-  "versionCode": 242,
-  "versionName": "2.0.159",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.159/cathuk-2.0.159.apk",
-  "notes": "Tampilan notif terpisah ala Shopee (tab Bank & Info App) + status baca polos",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.159...",
+  "versionCode": 243,
+  "versionName": "2.0.160",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.160/cathuk-2.0.160.apk",
+  "notes": "Lipat tanggal lewat Catatan Keuangan ke Riwayat Sebelumnya (dropdown utuh)",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.160",
+      "title": "Pembaruan v2.0.160",
+      "message": "Lipat tanggal lewat Catatan Keuangan ke Riwayat Sebelumnya (dropdown utuh)",
+      "date": "26 Dec 2026, 10:21 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.159",
       "title": "Pembaruan v2.0.159",
@@ -102,13 +109,6 @@
       "title": "Pembaruan v2.0.143",
       "message": "Asisten pintar: arahkan bayar cicilan + pilih foto bukti sebelum bayar",
       "date": "25 Dec 2026, 18:51 WIB",
-      "type": "release"
-    },
-    {
-      "id": "v2.0.142",
-      "title": "Pembaruan v2.0.142",
-      "message": "Ganti spinner Asisten dengan animasi gelombang suara",
-      "date": "25 Dec 2026, 15:17 WIB",
       "type": "release"
     }
   ]
