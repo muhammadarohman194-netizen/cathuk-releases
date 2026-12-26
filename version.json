@@ -1,11 +1,18 @@
 {
-  "versionCode": 238,
-  "versionName": "2.0.155",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.155/cathuk-2.0.155.apk",
-  "notes": "Edit catatan & pilih kategori cepat saat mencatat notif bank",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.155...",
+  "versionCode": 239,
+  "versionName": "2.0.156",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.156/cathuk-2.0.156.apk",
+  "notes": "Fix notif bank dobel dengan dedupe permanen & jam asli transaksi",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.156",
+      "title": "Pembaruan v2.0.156",
+      "message": "Fix notif bank dobel dengan dedupe permanen & jam asli transaksi",
+      "date": "26 Dec 2026, 08:51 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.155",
       "title": "Pembaruan v2.0.155",
@@ -102,13 +109,6 @@
       "title": "Pembaruan v2.0.140",
       "message": "Perbaiki kontras warna teks di semua tema",
       "date": "25 Dec 2026, 03:21 WIB",
-      "type": "release"
-    },
-    {
-      "id": "v2.0.139",
-      "title": "Pembaruan v2.0.139",
-      "message": "Sembunyikan tombol melayang Mendengarkan & suara Asisten siap mendengarkan saat aktif",
-      "date": "25 Dec 2026, 00:02 WIB",
       "type": "release"
     }
   ]
