@@ -3,8 +3,8 @@
   "versionName": "2.0.152",
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.152/cathuk-2.0.152.apk",
   "notes": "Ikon aplikasi baru & otomatis berubah warna mengikuti tema",
-  "deploying": false,
-  "deployMessage": "",
+  "deploying": true,
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.152...",
   "notifications": [
     {
       "id": "v2.0.152",
