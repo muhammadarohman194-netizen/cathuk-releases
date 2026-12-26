@@ -1,11 +1,18 @@
 {
-  "versionCode": 241,
-  "versionName": "2.0.158",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.158/cathuk-2.0.158.apk",
-  "notes": "Deteksi Notif Bank ON/OFF di menu & notif transaksi masuk ke lonceng",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.158...",
+  "versionCode": 242,
+  "versionName": "2.0.159",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.159/cathuk-2.0.159.apk",
+  "notes": "Tampilan notif terpisah ala Shopee (tab Bank & Info App) + status baca polos",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.159",
+      "title": "Pembaruan v2.0.159",
+      "message": "Tampilan notif terpisah ala Shopee (tab Bank & Info App) + status baca polos",
+      "date": "26 Dec 2026, 09:58 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.158",
       "title": "Pembaruan v2.0.158",
@@ -102,13 +109,6 @@
       "title": "Pembaruan v2.0.142",
       "message": "Ganti spinner Asisten dengan animasi gelombang suara",
       "date": "25 Dec 2026, 15:17 WIB",
-      "type": "release"
-    },
-    {
-      "id": "v2.0.141",
-      "title": "Pembaruan v2.0.141",
-      "message": "Ubah status Asisten Aktif menjadi loading Mendengarkan...",
-      "date": "25 Dec 2026, 15:00 WIB",
       "type": "release"
     }
   ]
