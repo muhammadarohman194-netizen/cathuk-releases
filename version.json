@@ -3,8 +3,8 @@
   "versionName": "2.0.153",
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.153/cathuk-2.0.153.apk",
   "notes": "Fix deteksi notif BCA Financial Diary (pengeluaran/pemasukan/pembayaran)",
-  "deploying": false,
-  "deployMessage": "",
+  "deploying": true,
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.153...",
   "notifications": [
     {
       "id": "v2.0.153",
