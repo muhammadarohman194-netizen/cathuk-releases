@@ -4,7 +4,7 @@
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.160/cathuk-2.0.160.apk",
   "notes": "Lipat tanggal lewat Catatan Keuangan ke Riwayat Sebelumnya (dropdown utuh)",
   "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.160...",
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.161...",
   "notifications": [
     {
       "id": "v2.0.160",
