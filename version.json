@@ -3,8 +3,8 @@
   "versionName": "2.0.155",
   "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.155/cathuk-2.0.155.apk",
   "notes": "Edit catatan & pilih kategori cepat saat mencatat notif bank",
-  "deploying": false,
-  "deployMessage": "",
+  "deploying": true,
+  "deployMessage": "Sedang proses deploying pembaruan v2.0.155...",
   "notifications": [
     {
       "id": "v2.0.155",
