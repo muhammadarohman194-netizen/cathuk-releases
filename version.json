@@ -1,11 +1,18 @@
 {
-  "versionCode": 243,
-  "versionName": "2.0.160",
-  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.160/cathuk-2.0.160.apk",
-  "notes": "Lipat tanggal lewat Catatan Keuangan ke Riwayat Sebelumnya (dropdown utuh)",
-  "deploying": true,
-  "deployMessage": "Sedang proses deploying pembaruan v2.0.161...",
+  "versionCode": 245,
+  "versionName": "2.0.162",
+  "apkUrl": "https://github.com/muhammadarohman194-netizen/cathuk-releases/releases/download/v2.0.162/cathuk-2.0.162.apk",
+  "notes": "Hapus teks CHPRO di UI lisensi PRO",
+  "deploying": false,
+  "deployMessage": "",
   "notifications": [
+    {
+      "id": "v2.0.162",
+      "title": "Pembaruan v2.0.162",
+      "message": "Hapus teks CHPRO di UI lisensi PRO",
+      "date": "26 Dec 2026, 21:51 WIB",
+      "type": "release"
+    },
     {
       "id": "v2.0.160",
       "title": "Pembaruan v2.0.160",
@@ -102,13 +109,6 @@
       "title": "Pembaruan v2.0.144",
       "message": "Sambungkan Ruang Obrolan ke asisten bayar cicilan & pilih foto bukti",
       "date": "25 Dec 2026, 19:04 WIB",
-      "type": "release"
-    },
-    {
-      "id": "v2.0.143",
-      "title": "Pembaruan v2.0.143",
-      "message": "Asisten pintar: arahkan bayar cicilan + pilih foto bukti sebelum bayar",
-      "date": "25 Dec 2026, 18:51 WIB",
       "type": "release"
     }
   ]
